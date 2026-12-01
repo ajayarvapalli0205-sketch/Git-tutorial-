@@ -1,2 +1,4 @@
 enter name
 enter password
+this is for testing purpose
+this is after moving login file into staging area to examine various types of status
